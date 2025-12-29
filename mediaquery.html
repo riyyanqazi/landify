@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<style>
+    .main{
+        display: flex;
+    }
+    .div1{
+        background-color: salmon;
+        height: 200px;
+        width: 400px;
+        font-size: 38px;
+        overflow: hidden;
+   border: 2px solid darkblue;
+   margin: 20px;
+    }
+
+    @media (max-width:900px) {
+        /* grid-row: ; */
+  .main{
+    grid-template-areas: ".main";
+  }
+        
+    }
+    @media (width<300px){
+     
+
+     .div1{
+   
+        background-color:firebrick;
+        font-size: 30px;
+        color: whitesmoke;
+        /* font-style; */
+     }
+    }
+.main{
+    margin: 20px;
+    padding: 20px;
+    /* padding: 20px; */
+}
+</style>
+<body>
+    <!-- <h1>Media Query Practice</h1> -->
+
+<div class="main">
+
+    <div class="div1">Lorem ipsum dolor sit amet consectetur adipisicing elit. Molestias nihil quibusdam nemo tenetur odit ut, numquam recusandae esse accusantium praesentium tempore minima fuga dolorum quasi nobis architecto voluptas! Veniam, repellendus?</div>
+    
+    <div class="div1">Lorem ipsum dolor sit amet consectetur adipisicing elit. Molestias nihil quibusdam nemo tenetur odit ut, numquam recusandae esse accusantium praesentium tempore minima fuga dolorum quasi nobis architecto voluptas! Veniam, repellendus?</div>
+
+    <div class="div1">Lorem ipsum dolor sit amet consectetur adipisicing elit. Molestias nihil quibusdam nemo tenetur odit ut, numquam recusandae esse accusantium praesentium tempore minima fuga dolorum quasi nobis architecto voluptas! Veniam, repellendus?</div>
+
+    <div class="div1">Lorem ipsum dolor sit amet consectetur adipisicing elit. Molestias nihil quibusdam nemo tenetur odit ut, numquam recusandae esse accusantium praesentium tempore minima fuga dolorum quasi nobis architecto voluptas! Veniam, repellendus?</div>
+
+    <div class="div1">Lorem ipsum dolor sit amet consectetur adipisicing elit. Molestias nihil quibusdam nemo tenetur odit ut, numquam recusandae esse accusantium praesentium tempore minima fuga dolorum quasi nobis architecto voluptas! Veniam, repellendus?</div>
+</div>
+</body>
+</html>

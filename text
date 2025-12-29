@@ -1,0 +1,50 @@
+   <footer style="height: 280px;background-color: black;color: white;">
+        <div class="container-fluid">
+            <div class="row col-lg-6">
+                <div style="height: 168px;padding: 10px;margin-top: 56px;" class="div">
+                    <!-- <div style="height: 26px; border: 2px solid red;" class="div"></div> -->
+                    <div class="div" style="display: flex;padding-left: 28px;
+                ">
+
+                        <img src="./assets/images/Color.png" alt="">
+
+                    </div>
+                    <div style="height: 64px;gap: 20px;margin-top: 20px;" class="div">
+                        <div style="height: 26px;display: flex;gap: 24px;" class="div">
+                            <ul style="display: flex;text-decoration: none;list-style: none;gap: 20px;">
+                                <li>Download</li>
+                                <li>License</li>
+
+                        </div>
+
+                        <div style="height: 26px;display: flex;gap: 24px;margin-top: 10px;" class="div">
+                            <ul style="display: flex;text-decoration: none;list-style: none;gap: 20px;">
+                                <li>About</li>
+                                <li>Featured</li>
+                                <li>Pricing</li>
+                                <li>Career</li>
+                                <li>Help</li>
+                                <li>Privacy Policy</li>
+                            </ul>
+                        </div>
+                        <div style="padding-left: 30px;padding-top: 22px;color: #D9DBE1;">
+                            <p>© 2020 Landify UI Kit. All rights reserved</p>
+
+                        </div>
+ </div>
+                    </div>
+               
+                </div>
+                </div>
+
+
+
+
+
+            <!-- <44 -->
+          
+
+       
+
+
+    </footer>
